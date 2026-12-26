@@ -1,0 +1,7 @@
+# Build output
+build/
+*.exe
+
+# Your own sounds and settings
+sounds/
+settings*.ini*
