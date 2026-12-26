@@ -4,6 +4,8 @@ Play sounds and music through your mic in Discord and games. A small native Wind
 
 ![Soundboard](docs/screenshot.png)
 
+**[Download Soundboard.exe](https://github.com/gngsterism/Soundboard/releases/latest)**
+
 ## Features
 
 - Play, pause and skip around in any sound, with a volume slider on each one
@@ -16,9 +18,11 @@ Play sounds and music through your mic in Discord and games. A small native Wind
 ## Setup
 
 1. Install [VB-CABLE](https://vb-audio.com/Cable/), a free virtual microphone, and restart your PC.
-2. Build `Soundboard.exe` (see below) and run it. It finds your mic and the cable by itself.
+2. [Download `Soundboard.exe`](https://github.com/gngsterism/Soundboard/releases/latest), put it in a folder of its own and run it. It finds your mic and the cable by itself.
 3. In Discord and in your games, choose **CABLE Output** as the microphone.
 4. In Discord, turn off noise suppression, echo cancellation and automatic gain control. They remove music.
+
+Windows may say "Windows protected your PC", because the app is not code-signed. Click **More info**, then **Run anyway**.
 
 Keep Soundboard running while you talk, because your voice goes through it too. Closing the window keeps it in the tray.
 
